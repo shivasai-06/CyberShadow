@@ -52,6 +52,7 @@ CyberShadow is designed for defensive education and simulation.
 - **Live Application:** [https://cyber-shadow-eight.vercel.app](https://cyber-shadow-eight.vercel.app/)
 - **Backend API:** [https://cybershadow-backend.onrender.com/](https://cybershadow-backend.onrender.com/)
 - **Source Code:** [https://github.com/shivasai-06/CyberShadow](https://github.com/shivasai-06/CyberShadow)
+- **Developer:** Dubbula Shiva Sai — [Portfolio](https://shiva-sai-portfolio.vercel.app/) · [GitHub](https://github.com/shivasai-06)
 
 ## Current Status
 CyberShadow has progressed beyond its initial project-foundation phase, with frontend application screens, simulation and analysis engines, results visualization, dashboard components, and AI-assistant integration implemented in the codebase.
